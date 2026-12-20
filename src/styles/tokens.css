@@ -1,0 +1,54 @@
+:root {
+  /* Palette — Editorial Light Theme */
+  --color-bg: #fafaf8;
+  --color-surface: #ffffff;
+  --color-card: #f5f6f8;
+  --color-ink: #171717;
+  --color-ink-secondary: #525252;
+  --color-muted: #737373;
+  --color-subtle: #9a9a95;
+  --color-accent: #3659d9;
+  --color-accent-hover: #2b49b8;
+  --color-accent-soft: rgba(54, 89, 217, 0.08);
+  --color-accent-border: rgba(54, 89, 217, 0.22);
+  --color-border: #eaeaea;
+  --color-border-strong: #d4d4d2;
+  --color-status: #16a34a;
+  --color-status-soft: rgba(22, 163, 74, 0.1);
+
+  /* Distinct subtle surface tints for Featured Projects */
+  --project-hydro-bg: #f1f4fa;
+  --project-commerce-bg: #f5f5f3;
+  --project-traffic-bg: #f2f4f5;
+  --project-echo-bg: #f6f4f8;
+  --project-sales-bg: #f1f5f3;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1180px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --section-space: clamp(4.5rem, 8.5vw, 7.5rem);
+  --nav-height: 72px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Subtle elevation — crisp, never heavy */
+  --shadow-xs: 0 1px 2px rgba(23, 23, 23, 0.04);
+  --shadow-sm: 0 4px 16px rgba(23, 23, 23, 0.04), 0 1px 3px rgba(23, 23, 23, 0.03);
+  --shadow-md: 0 14px 40px rgba(23, 23, 23, 0.06), 0 2px 8px rgba(23, 23, 23, 0.03);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 620ms;
+}
